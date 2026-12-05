@@ -4,9 +4,9 @@ Static pages for https://captionpop.app, hosted from this repository. All source
 
 ## Current review
 
-The site uses background #17221A, cards #212F25, raised surfaces #314636, dusty rose accent #D7A4B2 and outlines #526556. The current gradient mark and matching 512px app icon are under assets/.
+The site uses background #17221A, cards #212F25, raised surfaces #314636 and outlines #526556. Text accents use #FF517F, and primary buttons use a 45-degree gradient from #C327BB to #FF517F. The v12 mark and matching 512px app icon are in assets/.
 
-Home describes the 1.4.1 test release and notes that access and features depend on the test release assigned in Google Play. Update public availability after the production release goes live. Pricing text uses Google Play local pricing.
+Home describes the public Android release. Pricing text uses Google Play local pricing.
 
 For a local preview, run `python -m http.server 8080 --bind 127.0.0.1` from this directory. Open http://127.0.0.1:8080/.
 
